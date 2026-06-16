@@ -1,0 +1,283 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Haven Bookstore</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#2c3e50;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f1c40f;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('bookbg.avif');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+section{
+    padding:60px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#2c3e50;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.category-box{
+    background:white;
+    width:220px;
+    text-align:center;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    font-size:20px;
+    font-weight:bold;
+}
+
+.about{
+    text-align:center;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.contact-form{
+    max-width:600px;
+    margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact-form button{
+    background:#3498db;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.contact-form button:hover{
+    background:#2980b9;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+<a href="#home">Home</a>
+<a href="#explore">Explore Books</a>
+<a href="#categories">Categories</a>
+<a href="#bestsellers">Best Sellers</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+<h1>Book Haven</h1>
+<p>Your Gateway to Knowledge, Stories & Inspiration</p>
+</section>
+
+<!-- EXPLORE BOOKS -->
+<section id="explore">
+<h2>Explore Books</h2>
+
+<div class="card-container">
+
+<div class="card">
+<img src="milk and honey.jpg" alt="">
+<h3>The Alchemist</h3>
+<p>A timeless story about dreams and destiny.</p>
+</div>
+
+<div class="card">
+<img src="bokks.jpg" alt="">
+<h3>Atomic Habits</h3>
+<p>Build good habits and transform your life.</p>
+</div>
+
+<div class="card">
+<img src="harry porter.jpg" alt="">
+<h3>Harry Potter</h3>
+<p>Magical adventures in a wizarding world.</p>
+</div>
+
+</div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories">
+<h2>Book Categories</h2>
+
+<div class="card-container">
+<div class="category-box">📖 Fiction</div>
+<div class="category-box">🔬 Science</div>
+<div class="category-box">💻 Technology</div>
+<div class="category-box">📜 History</div>
+<div class="category-box">💼 Business</div>
+<div class="category-box">👤 Biography</div>
+</div>
+</section>
+
+<!-- BEST SELLERS -->
+<section id="bestsellers">
+<h2>Best Sellers</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Atomic Habits</h3>
+<p>#1 Self Improvement Bestseller</p>
+</div>
+
+<div class="card">
+<h3>Rich Dad Poor Dad</h3>
+<p>World Famous Finance Book</p>
+</div>
+
+<div class="card">
+<h3>The Alchemist</h3>
+<p>Millions of Copies Sold Worldwide</p>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+
+<div class="about">
+<p>
+Welcome to <strong>Book Haven</strong>, your trusted online bookstore.
+We offer a wide collection of books from fiction, science,
+technology, business, and self-development. Our goal is to
+connect readers with books that inspire learning, creativity,
+and personal growth.
+</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+
+<div class="contact-form">
+<form>
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+</section>
+
+<footer>
+<p>© 2025 Book Haven | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
